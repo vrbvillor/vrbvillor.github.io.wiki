@@ -2,3 +2,4 @@
 
 
 [Angular文档入口](https://github.com/vrbvillor/vrbvillor.github.io/issues/1)
++ [ng Function](https://github.com/vrbvillor/vrbvillor.github.io/issues/2)
